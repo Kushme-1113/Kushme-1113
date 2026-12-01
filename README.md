@@ -24,6 +24,5 @@ I am interested in **Data Science**, **Machine Learning**, **Data Analytics**, a
 
 ---
 
-### Languages & Interests
-- **Languages:** Hindi, English, Bhojpuri
-- **Interests:** Singing and music
+### Languages
+- Hindi, English, Bhojpuri
